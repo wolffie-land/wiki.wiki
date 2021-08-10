@@ -1,0 +1,1 @@
+Skills that will be avaible in the game.
